@@ -1,6 +1,4 @@
-¡Bienvenid@s al Wiki del primer ejercicio!
-
-* Programa: Calcular la raíz cuadrada de un número n e imprimirla por pantalla
+Este programa calcula la raíz cuadrada de un número n e imprimirla por pantalla
 
 ```
 #include <stdio.h>
