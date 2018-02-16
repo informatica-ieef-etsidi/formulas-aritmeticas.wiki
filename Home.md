@@ -1,4 +1,4 @@
-¡Bienvenid@s al Wiki de este primer repositorio!
+# ¡Bienvenid@s al Wiki de este primer repositorio!
 
 En él subiremos nuestros primeros programas para calcular fórmulas simples.
 
