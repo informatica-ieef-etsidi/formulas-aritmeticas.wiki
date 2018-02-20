@@ -1,3 +1,5 @@
+// Autora: Raquel Cedazo
+
 Este programa calcula la raíz cuadrada de un número n e imprimirla por pantalla
 
 ```
